@@ -1,0 +1,23 @@
+# Datasets and raw audio
+*.zip
+*.tar.gz
+*.flac
+*.wav
+*.mp3
+*.ogg
+ai-engine/datasets/*
+!ai-engine/datasets/.gitkeep
+
+# Extracted feature arrays and model weights
+*.npz
+*.npy
+*.pt
+*.pth
+*.onnx
+
+# Python / environment / secrets
+__pycache__/
+*.pyc
+.venv/
+.env
+node_modules/
